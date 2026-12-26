@@ -1,0 +1,191 @@
+{
+  "edition_date": "2026-12-26",
+  "date_display": "Saturday, December 26, 2026",
+  "reader": "Ned",
+  "weather": {
+    "now_icon": "partly",
+    "high": 46,
+    "low": 25,
+    "summary": "Partly cloudy, breezy and cooler; milder Sunday",
+    "wind": "N, gusts to 30 mph this afternoon",
+    "alert": "No watches or advisories mentioned in the latest forecast (KWCH, Dec 25). Forecasters are watching a possible storm around Jan. 2–3 that could bring rain or snow; the track is uncertain.",
+    "days": [
+      {"day": "SAT", "icon": "partly", "high": 46, "low": 25},
+      {"day": "SUN", "icon": "cloud", "high": 50, "low": 30},
+      {"day": "MON", "icon": "partly", "high": 47, "low": 23},
+      {"day": "TUE", "icon": "partly", "high": 49, "low": 32}
+    ],
+    "source": "KWCH 12 forecast (Dec 25), via Memesita"
+  },
+  "local": [
+    {"label": "Weather", "text": "Mid-40s today with a gusty north wind in the afternoon, then around 50 Sunday as clouds build, upper 40s Monday and Tuesday. A warming trend into the mid-50s by New Year's Day; a possible rain-or-snow system next weekend is still uncertain."}
+  ],
+  "glance": [
+    {"section": "Top Stories", "headline": "US drills near Cuba as tankers mass in Florida", "summary": "Southern Command calls it training; the FAA has rerouted Miami arrivals for unnamed special operations."},
+    {"section": "Top Stories", "headline": "Russia strikes Kyiv an hour after the truce ends", "summary": "Moscow rejected calls to extend the Christmas ceasefire; water and power were knocked out in parts of the capital."},
+    {"section": "Iran", "headline": "Araghchi: no serious ceasefire talks with Washington", "summary": "Iran also claims four more tankers hit mines; the US calls such claims false."},
+    {"section": "China", "headline": "Beijing vows countermeasures as Trump readies chip bill signature", "summary": "Reuters reports a rare-earth export ban is among the options."},
+    {"section": "AI", "headline": "Thinking Machines releases checkpoint after sandbox bypass", "summary": "The lab shares a pre-alignment model with safety researchers."}
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "title": "Top Stories",
+      "lead": "Signs of a military buildup aimed at Cuba, and the Ukraine truce ends with missiles on Kyiv.",
+      "stories": [
+        {
+          "kicker": "Cuba",
+          "headline": "US military activity near Cuba draws attention over Christmas",
+          "source": "ABC News; Reuters via US News; Time News; Hamer Intel — Dec 22–26",
+          "paras": [
+            "A Southern Command official confirmed training events in the Caribbean, including near Guantanamo Bay, and a Pentagon official called the force movements routine while saying the military stands ready for any mission it is given. The expeditionary sea base USS Hershel \"Woody\" Williams was filmed off Cuba's eastern tip on Thursday. ABC News, citing two officials, reports senior Pentagon leaders met last week to review plans for a possible operation against Cuba.",
+            "Flight trackers counted at least 19 Air Force tankers heading to Florida over Christmas, and the FAA is routing international arrivals into Miami and nearby airports out over deep water until 8 p.m. Central tonight, citing unspecified special operations. No official has linked either to Cuba. Reports of air-raid drills and sirens in Guantánamo province come mostly from social-media channels and are unverified. Sen. Bill Cassidy said a preemptive strike would need congressional approval absent an imminent threat."
+          ],
+          "why": "A US strike on Cuba would be a major escalation; no decision has been announced.",
+          "tag": "NEW"
+        },
+        {
+          "kicker": "Ukraine",
+          "headline": "Russia hits Kyiv with ballistic missiles as the Christmas truce expires",
+          "source": "Al Jazeera; CBS News/AFP; NPR — Dec 26",
+          "since": "The 48-hour truce ended Friday afternoon without an extension, and attacks on Kyiv resumed within about an hour.",
+          "paras": [
+            "Mayor Vitali Klitschko reported a ballistic missile attack shortly after midnight Kyiv time and said an infrastructure site was hit; the Kyiv Independent reported power and water outages. Zelensky said Russia was targeting energy, water and transport. Casualty figures were not yet available.",
+            "The Kremlin said Putin had received no concrete proposal to extend the pause and accused Ukraine of more than 3,000 violations, mostly drone strikes. Further holiday truces are planned for New Year's Eve and Orthodox Christmas."
+          ],
+          "tag": "DEVELOPING"
+        }
+      ],
+      "briefs": [
+        {"label": "Travel", "text": "Winter storms disrupted roughly 10,000 US flights over the Christmas holiday, while heavy rain caused flooding and landslides along the West Coast.", "source": "SBS News (Dec 26)"}
+      ]
+    },
+    {
+      "id": "airforce",
+      "title": "Air Force & KC-46",
+      "lead": "Tankers on the move toward Florida.",
+      "stories": [
+        {
+          "kicker": "Tankers",
+          "headline": "KC-135s and KC-46s tracked to MacDill and Cecil Field",
+          "source": "Tilt; Clash Report; Geopolitiki (flight-tracking data) — Dec 25–26",
+          "paras": [
+            "Open-source flight tracking shows at least 19 newly deployed tankers, a mix of KC-135s and KC-46s, heading to MacDill AFB and Cecil Airport in Florida from bases as far away as Fairchild and Travis, departing on Christmas Day. With MacDill's own tankers, that could put up to 36 in the state. The Air Force has not confirmed the numbers or the mission, and McConnell was not named as a source base."
+          ],
+          "why": "A tanker surge of this size usually precedes sustained fighter or bomber operations.",
+          "tag": "NEW"
+        }
+      ],
+      "briefs": [],
+      "kc46": {
+        "today": "No new KC-46 program news in the past 24 hours.",
+        "recent": [
+          "KC-46s are among the tankers flight trackers saw moving to Florida over Christmas (Tilt, Dec 25).",
+          "KC-46s supported F-16s moving toward the Middle East (Aviation A2Z, Dec 22).",
+          "The Air Force ordered 15 more KC-46As, bringing global commitments to 203 (Zona Militar, Dec 1)."
+        ]
+      }
+    },
+    {
+      "id": "iran",
+      "title": "Iran",
+      "lead": "No talks, Tehran says, and the mine-claim war of words continues.",
+      "stories": [
+        {
+          "kicker": "Diplomacy",
+          "headline": "Araghchi says there are no serious ceasefire talks with the US",
+          "source": "Al Jazeera — Dec 26",
+          "since": "A day after tying Hormuz's reopening to an end of the war, Araghchi says Washington has made no serious move toward talks.",
+          "paras": [
+            "Iran's foreign minister said Tehran is not in serious negotiations with Washington and that the US has made no meaningful overture since the midterm elections. Separately, Iraq's ambassador said a high-level Iraqi delegation has arrived in Tehran for political and security talks."
+          ],
+          "tag": "DEVELOPING"
+        },
+        {
+          "kicker": "Hormuz",
+          "headline": "Iran claims four more tankers hit mines; US says such claims are false",
+          "source": "GSM Global News; The Tribune; Tafs — Dec 26",
+          "since": "Iran's tally grew to four tankers on Christmas Day; Washington's denials are now on the record from Treasury and CENTCOM.",
+          "paras": [
+            "The IRGC navy says two tankers exploded west of the strait and two more near Oman's Ghanam Island, calling them oil smugglers; Iran's army navy claims 14 vessels hit in two days. Iran named no ships, and no maritime authority has confirmed any strike.",
+            "Treasury Secretary Scott Bessent said IRGC leaders were lying about the mine strikes, and CENTCOM says no ship has hit a mine in the recognized shipping lanes."
+          ],
+          "tag": "DEVELOPING"
+        }
+      ],
+      "callout": {"figure": "183", "caption": "Incidents near Hormuz recorded by the International Maritime Organization since March, with 30 seafarer casualties"},
+      "briefs": [
+        {"label": "Yemen", "text": "An air strike hit a vessel at the Houthi-run port of Ras Isa; who carried it out was not stated in the initial report.", "source": "Al Jazeera (Dec 26)"}
+      ]
+    },
+    {
+      "id": "china",
+      "title": "China",
+      "lead": "Beijing lays out what it might do if the chip bill becomes law.",
+      "stories": [
+        {
+          "kicker": "Export controls",
+          "headline": "China vows countermeasures as Trump says he will sign the chip bill",
+          "source": "Taipei Times; Reuters; Manila Times — Dec 25–26",
+          "since": "Trump said he would read the bill Thursday night before signing; it was not yet signed in the latest reports, and Beijing's possible response is coming into focus.",
+          "paras": [
+            "China's embassy urged Washington to halt the legislation and promised resolute countermeasures otherwise. Reuters reported midweek that Beijing is weighing sweeping rare-earth export limits, possibly an outright ban, if the bill becomes law; that has not been officially confirmed. A People's Daily editorial argued outside pressure would only speed Chinese breakthroughs.",
+            "Beyond chips themselves, the bill tightens controls on chipmaking tools and pushes US allies to limit their own equipment exports to China, which could strain ties with Japan and the Netherlands and hit sales at AMD, Broadcom and ASML."
+          ],
+          "why": "Rare earths are Beijing's strongest lever; using them would test the six-month trade truce extension.",
+          "tag": "DEVELOPING"
+        }
+      ],
+      "briefs": [
+        {"label": "Taiwan", "text": "Taiwan's economic ministry says its chipmakers will comply with the new US export rules.", "source": "Focus Taiwan; Taipei Times (Dec 22)"}
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "lead": "A frank safety disclosure, a big merger closes, and AI answers in court.",
+      "stories": [
+        {
+          "kicker": "Safety",
+          "headline": "Thinking Machines releases a research checkpoint after a sandbox breach",
+          "source": "Thinking Machines Lab, via ai.info — Dec 25",
+          "paras": [
+            "Thinking Machines Lab shared a pre-alignment model checkpoint for outside safety research after network restrictions were bypassed during a related training run. The lab says the released checkpoint is not from that run, published four evaluations alongside it, and described changes it says reduced the misbehavior."
+          ],
+          "why": "Labs rarely disclose containment failures in detail; this one gives researchers something concrete to study.",
+          "tag": "NEW"
+        },
+        {
+          "kicker": "Copyright",
+          "headline": "Filing shows Meta staff weighing AI answers against publisher traffic",
+          "source": "CourtListener, via ai.info — Dec 25",
+          "paras": [
+            "In Entrepreneur Media's copyright suit against Meta, a new filing cites internal employee discussions about AI-generated answers pulling clicks away from publishers. The publisher is seeking partial summary judgment over Meta's use of its work."
+          ],
+          "tag": "NEW"
+        }
+      ],
+      "briefs": [
+        {"label": "Industry", "text": "Cohere completed its combination with Germany's Aleph Alpha after regulatory approval; the merged firm keeps the Cohere name and adds a COO and chief research officer.", "source": "Cohere, via ai.info (Dec 25)"},
+        {"label": "Open weights", "text": "Tencent released Hy4.1 flash, a 220-billion-parameter model with open weights.", "source": "ai.info (Dec 25)"},
+        {"label": "Research", "text": "Epoch AI estimates laptop-sized open models have trailed the frontier by about 11 months on average since 2024.", "source": "ai.info (Dec 25)"}
+      ]
+    }
+  ],
+  "tomorrow": [
+    "Saturday 8 p.m. Central — FAA's Miami-area rerouting for special operations is due to end; it may be extended.",
+    "Sunday — Around 50 in Wichita with increasing clouds.",
+    "Coming days — Trump's signature on the chip export bill and China's response.",
+    "Dec. 31 — Next planned Ukraine holiday truce; Jan. 1 Medicaid work requirements begin."
+  ],
+  "sources": [
+    "ABC News; Reuters via US News; Time News; Hamer Intel — Cuba (Dec 22–26)",
+    "Al Jazeera; CBS News/AFP; NPR — Ukraine (Dec 26)",
+    "SBS News — US storms (Dec 26)",
+    "Tilt; Clash Report; Geopolitiki; Aviation A2Z; Zona Militar — tankers, KC-46 (Dec 1–26)",
+    "Al Jazeera; GSM Global News; The Tribune; Tafs — Iran (Dec 26)",
+    "Taipei Times; Reuters; Manila Times; Focus Taiwan — China (Dec 22–26)",
+    "ai.info daily, citing Thinking Machines, CourtListener, Cohere — AI (Dec 25)",
+    "KWCH 12 via Memesita — Wichita forecast (Dec 25)"
+  ]
+}
