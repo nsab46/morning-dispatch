@@ -1,0 +1,281 @@
+{
+  "edition_date": "2027-01-02",
+  "date_display": "Saturday, January 2, 2027",
+  "reader": "Ned",
+  "weather": {
+    "now_icon": "cloud",
+    "high": 57,
+    "low": 54,
+    "summary": "Dense fog until early afternoon, then mostly cloudy and breezy; storms tonight",
+    "wind": "E 5–15 mph, turning SSE with gusts to 25; SSE 15–22 gusting 31 tonight",
+    "alert": "Dense Fog Advisory until 11 a.m. today, with widespread fog lingering toward 1 p.m. Showers and thunderstorms are near-certain tonight (90%) with gusts past 30 mph; a few showers may linger early Sunday.",
+    "days": [
+      {
+        "day": "SAT",
+        "icon": "rain",
+        "high": 57,
+        "low": 54
+      },
+      {
+        "day": "SUN",
+        "icon": "partly",
+        "high": 61,
+        "low": 37
+      },
+      {
+        "day": "MON",
+        "icon": "sun",
+        "high": 59,
+        "low": 37
+      },
+      {
+        "day": "TUE",
+        "icon": "sun",
+        "high": 57,
+        "low": 35
+      }
+    ],
+    "source": "NWS Wichita point forecast (3:16 a.m. CST, Jan 2)"
+  },
+  "local": [
+    {
+      "label": "Weather",
+      "text": "Another foggy morning under an advisory, then mostly cloudy near 57 with gusty southeast winds. Showers and storms arrive tonight; Sunday clears after any early showers and reaches 61 with south gusts near 30 mph. Monday is sunny near 59."
+    }
+  ],
+  "glance": [
+    {
+      "section": "Iran",
+      "headline": "US and Israel launch new strikes on Iran; CENTCOM calls it major combat",
+      "summary": "Trump put the odds that Supreme Leader Mojtaba Khamenei was killed at 50-50 or better; Iran has not confirmed."
+    },
+    {
+      "section": "Iran",
+      "headline": "Iran fires missiles and drones at US sites across the Gulf",
+      "summary": "Saudi Arabia reports intercepts near Prince Sultan Air Base; the US Embassy in Riyadh was reportedly hit."
+    },
+    {
+      "section": "Top Stories",
+      "headline": "Virginia becomes fifth state to declare a cyber emergency",
+      "summary": "Officials link a wave of attacks to autonomous AI hacking tools; Kansas declared one Dec. 21."
+    },
+    {
+      "section": "China",
+      "headline": "US chip export law takes effect without Trump's signature",
+      "summary": "Beijing vows countermeasures; Xi used his New Year address to press for reunification with Taiwan."
+    },
+    {
+      "section": "AI",
+      "headline": "New York's frontier-AI safety law is now in force",
+      "summary": "Large developers must report safety incidents within 72 hours or face fines up to $3 million."
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "title": "Top Stories",
+      "lead": "The war with Iran reignites on the eve of a new Congress, and states scramble against a wave of AI-driven hacking.",
+      "stories": [
+        {
+          "kicker": "Congress",
+          "headline": "Democrats plan a war-powers push as they take the House on Sunday",
+          "source": "CBS News, Irish Times — Jan 1–2",
+          "tag": "NEW",
+          "paras": [
+            "The Iran strikes came less than 48 hours before the new Congress is sworn in. House Democratic leader Hakeem Jeffries plans binding war-powers legislation early next week, Senate Democratic leader Chuck Schumer condemned the operation, and Rep. Ro Khanna said he would file articles of impeachment. Senate Majority Leader John Thune and Sen. Tom Cotton backed the strikes.",
+            "The White House says it will declassify the intelligence behind Trump's claims of Iranian assassination plotting and chemical weapons work; officials have not yet released supporting evidence."
+          ],
+          "why": "A Democratic House gives opponents a vote on the war for the first time; a Republican Senate and a veto still stand in the way."
+        },
+        {
+          "kicker": "Cyber",
+          "headline": "Virginia joins Kansas and three other states in a cyber emergency",
+          "source": "Axios, Virginia Mercury, Washington Times — Dec 31",
+          "tag": "NEW",
+          "paras": [
+            "Gov. Abigail Spanberger declared a 45-day emergency after Christmas attacks hit the state's social services benefits portal and a vendor running its outdoors licensing site. The order frees up to $12 million and activates the National Guard for cyber work. Maryland, Missouri, Kansas and Wyoming declared emergencies earlier in December.",
+            "Axios reports officials and researchers tie the wave to autonomous AI hacking tools that let one operator hit dozens of targets at once, though no single tool or group has been blamed for every breach. Kansas investigators confirmed an AI agent stole personal data there."
+          ]
+        }
+      ],
+      "callout": {
+        "figure": "5",
+        "caption": "States that have declared cyber emergencies since Dec. 11, including Kansas (Axios)"
+      },
+      "briefs": [
+        {
+          "label": "Cuba",
+          "text": "Havana released footage of a US airstrike site and said its drones were purely defensive; Raúl Castro used his New Year message to call for unity.",
+          "source": "SBS News roundup — Jan 2"
+        }
+      ]
+    },
+    {
+      "id": "airforce",
+      "title": "Air Force & KC-46",
+      "lead": "Air Force assets are at the center of the renewed Iran campaign, and Gulf bases are again in Iran's sights.",
+      "stories": [
+        {
+          "kicker": "Operations",
+          "headline": "CENTCOM drops the military's largest conventional bomb on a Hormuz island",
+          "source": "CBS News, Irish Times, Yahoo News — Jan 1–2",
+          "tag": "NEW",
+          "paras": [
+            "CENTCOM said it dropped a GBU-43, the 'Mother of All Bombs,' on an Iranian island in the Strait of Hormuz that it says the Revolutionary Guard uses to threaten shipping; unnamed sources identified it as Farsi Island. US officials said the wider strikes targeted nuclear, missile and drone sites, command nodes and radars.",
+            "Saudi Arabia said it intercepted Iranian ballistic missiles aimed at Al Kharj, home to Prince Sultan Air Base, which hosts US forces; reported counts range from five to seven. No US casualties had been reported as of early Saturday."
+          ],
+          "why": "Tanker and airlift demand surges in a campaign like this, and Gulf bases are now direct targets."
+        }
+      ],
+      "briefs": [
+        {
+          "label": "Pay",
+          "text": "The new Congress convenes Sunday with special and incentive pays still lapsed; no pay-focused defense bill has been introduced yet.",
+          "source": "Air & Space Forces Magazine — Dec 22–31"
+        }
+      ],
+      "kc46": {
+        "today": "No new KC-46 program news in the past 24 hours.",
+        "recent": []
+      }
+    },
+    {
+      "id": "iran",
+      "title": "Iran",
+      "lead": "Two days after saying nothing was imminent, Trump ordered a new air campaign, and Iran struck back across the region.",
+      "stories": [
+        {
+          "kicker": "Strikes",
+          "headline": "US and Israel strike Iran's leadership, nuclear and military sites",
+          "source": "CBS News, Irish Times, PBS NewsHour, Al-Monitor — Jan 1–2",
+          "tag": "DEVELOPING",
+          "since": "Trump said Thursday no strikes were imminent; by Friday evening US and Israeli jets were hitting Iran in what CENTCOM calls major combat operations.",
+          "paras": [
+            "Trump announced the strikes about 6:45 p.m. Eastern Friday, citing an Iranian assassination campaign and rapid chemical weapons development; he has not released evidence. Explosions were reported in Tehran, Mashhad and Tabriz. Israeli media reported an attempt on Supreme Leader Mojtaba Khamenei in Mashhad, and Trump told the New York Times the chance he and the Guard commander were killed was 50-50 or better. Their fate is unconfirmed.",
+            "Iranian state TV confirmed the death of Saeed Jalili, the supreme leader's representative and former nuclear negotiator. The IAEA says Iran reported attacks on Fordo with no rise in off-site radiation. Israeli officials say the goal is to destroy nuclear and alleged chemical programs, not regime change."
+          ],
+          "why": "The stalemate since summer is over; whether Iran's leadership survived will shape everything that follows."
+        },
+        {
+          "kicker": "Retaliation",
+          "headline": "Iran hits back at US targets from Riyadh to Baghdad",
+          "source": "CBS News, Irish Times — Jan 2",
+          "tag": "NEW",
+          "paras": [
+            "Officials said the US Embassy in Riyadh was hit several times, with at least one building on fire, and Iraq's military said five drones targeted the US Embassy in Baghdad. Debris from an interception killed one person in Dubai, and the UAE told residents to shelter.",
+            "The Revolutionary Guard claims it badly damaged US Fifth Fleet facilities in Bahrain and radar sites in Oman; neither the US nor those governments has confirmed it. Iran has called an emergency UN Security Council meeting, and President Pezeshkian promised a crushing response."
+          ]
+        }
+      ],
+      "callout": {
+        "figure": "50-50",
+        "caption": "Trump's estimate that Khamenei and the IRGC chief were killed (his claim; unconfirmed)"
+      },
+      "briefs": [
+        {
+          "label": "Warning",
+          "text": "Trump said Iran's power plants will be struck if Gulf energy facilities are attacked.",
+          "source": "CBS News — Jan 1"
+        },
+        {
+          "label": "Diplomacy",
+          "text": "Saudi Arabia called for an end to the fighting and a return to talks mediated by Qatar and Pakistan; the regional meeting Iran planned to host Sunday is now in doubt.",
+          "source": "Irish Times — Jan 2"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "title": "China",
+      "lead": "The chip law is on the books, and Beijing answers so far with warnings and a Taiwan message.",
+      "stories": [
+        {
+          "kicker": "Export controls",
+          "headline": "Chip curbs become law without Trump's signature; Beijing threatens countermeasures",
+          "source": "Political.org, TNW citing Bloomberg, Reuters — Dec 30–Jan 1",
+          "tag": "DEVELOPING",
+          "since": "The law has now taken effect (Jan. 1 or 2, depending on the count), and China's Commerce Ministry repeated its threat without naming a step.",
+          "paras": [
+            "The law bars licenses for the most powerful AI processors to China, caps shipments of a given chip to China at half of US domestic sales, requires chip location tracking, and gives allies like the Netherlands 150 days to align on chipmaking tools. China's Commerce Ministry warned of serious damage to relations and supply-chain chaos.",
+            "Bloomberg's sources expect a small opening signal, such as shifting US farm purchases, trade probes or yttrium limits, before anything harsher. A full rare-earth ban, reported by Reuters as under consideration, remains unconfirmed."
+          ],
+          "why": "China's first move will show whether this becomes a rare-earth fight."
+        }
+      ],
+      "callout": {
+        "figure": "50%",
+        "caption": "Cap on shipments of a given AI chip to China, relative to US domestic sales (new law)"
+      },
+      "briefs": [
+        {
+          "label": "Taiwan",
+          "text": "Xi's New Year address again called for reunification and urged people in Taiwan to join cross-strait development, his fourth such address in a row.",
+          "source": "ZeroHedge citing Clash Report — Dec 31"
+        },
+        {
+          "label": "AI law",
+          "text": "China published an 81-article draft AI law with human-control rules and fines, open for comment until Jan. 29.",
+          "source": "The World of AI roundup — Jan 1"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "lead": "A new state safety law starts, and the Gemini theft keeps pressure on lab security.",
+      "stories": [
+        {
+          "kicker": "Regulation",
+          "headline": "New York's RAISE Act takes effect for frontier developers",
+          "source": "The World of AI roundup — Jan 1",
+          "tag": "NEW",
+          "paras": [
+            "The law requires the largest AI developers to report safety incidents to the state within 72 hours, with fines up to $3 million. The roundup says six developers have registered. It joins California's frontier-model law as the main state rules for top labs while federal policy moves mainly by executive order."
+          ],
+          "why": "State rules are now the main binding safety requirements for frontier labs in the US."
+        },
+        {
+          "kicker": "Models",
+          "headline": "SpaceX's xAI opens Grok 5 in a limited beta",
+          "source": "Real Python weekly roundup — Jan 1",
+          "tag": "NEW",
+          "paras": [
+            "Most users must apply for access. API pricing is $2 per million input tokens and $6 per million output tokens, half price during the beta, positioning it against the leading OpenAI and Anthropic models. (This digest is written by Claude, an Anthropic model.)"
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "label": "Anthropic",
+          "text": "Roundups report Anthropic said it mistakenly sent Claude chat titles to fraud vendor Sift and removed a device check from its desktop app; details are not yet independently verified. (This digest is written by Claude, an Anthropic model.)",
+          "source": "The World of AI, Real Python — Jan 1"
+        },
+        {
+          "label": "Math",
+          "text": "OpenAI's claimed AI-written proof has passed all 88 independent machine checks; a human audit is still open.",
+          "source": "Real Python — Jan 1"
+        },
+        {
+          "label": "Lithuania",
+          "text": "Hackers using AI breached Lithuania's e-government gateway, exposing data on about 2.9 million users.",
+          "source": "The World of AI roundup — Jan 1"
+        }
+      ]
+    }
+  ],
+  "tomorrow": [
+    "Saturday — Watch for confirmation of Khamenei's fate and the emergency UN Security Council session.",
+    "Saturday night — Showers and storms in Wichita, gusts past 30 mph.",
+    "Sunday, Jan. 3 — New Congress sworn in; Democrats take the House and prepare a war-powers vote.",
+    "Tuesday, Jan. 12 — Hegseth due before Senate Armed Services."
+  ],
+  "sources": [
+    "CBS News live updates, Irish Times, PBS NewsHour, Al-Monitor, Yahoo News — Iran and operations (Jan 1–2)",
+    "Axios, Virginia Mercury, Washington Times — state cyber emergencies (Dec 31)",
+    "SBS News roundup — Cuba (Jan 2)",
+    "Air & Space Forces Magazine — pay and KC-46 background (Dec 22–31)",
+    "Political.org, TNW citing Bloomberg and Reuters, ZeroHedge — China (Dec 30–Jan 1)",
+    "The World of AI, Real Python — AI (Jan 1)",
+    "National Weather Service Wichita — forecast (Jan 2)"
+  ]
+}
